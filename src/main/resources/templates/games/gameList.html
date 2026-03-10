@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<h1>경기 목록</h1>
+
+<table border="1">
+
+    <tr>
+        <th>제목</th>
+        <th>장소</th>
+    </tr>
+
+    <tr th:each="game : ${games}">
+        <td th:text="${game.title}"></td>
+        <td th:text="${game.location}"></td>
+    </tr>
+
+</table>
+
+<a href="/games/new">경기 생성</a>
+
+</body>
+</html>

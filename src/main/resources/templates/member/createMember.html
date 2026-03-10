@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>회원 등록</title>
+</head>
+<body>
+
+<h1>회원 등록</h1>
+
+<form action="/members/new" method="post">
+
+    이름 :
+    <input type="text" name="name"><br>
+
+    학번 :
+    <input type="text" name="studentId"><br>
+
+    팀 :
+    <input type="text" name="team"><br>
+
+    비밀번호 :
+    <input type="password" name="pw"><br>
+
+    전화번호 :
+    <input type="text" name="phoneNumber"><br>
+
+    <button type="submit">회원 등록</button>
+
+</form>
+
+</body>
+</html>
